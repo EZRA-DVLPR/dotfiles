@@ -4,13 +4,11 @@ Welcome to my setup!
 
 I utilize 2 machines for what I do:
 1. My laptop which is a Macbook Pro that I use for development remotely.
-2. My primary machine however, is a dual-boot Windows/Linux machine that I use for gaming and development.
-
-I use arch btw. lol
+2. My PC Desktop is a Windows machine that I use for gaming and development. I used to dual-boot with Arch, but for many reasons have abandoned the dual boot.
 
 This repo is a collection of the dotfiles that are used to configure my machines so my digital workstations are more in sync with one another for work-related stuff.
 
-## Quick Description of my setup for my Arch Linux machine
+## Quick Description of my setup for past my Arch Linux machine
 
 > [!Note]
 > My Arch part of the PC has 3 different ways of logging in as a user:
@@ -20,21 +18,15 @@ This repo is a collection of the dotfiles that are used to configure my machines
 
 - OS: Arch
 - Window Manager: Awesome, KWin
-- Widgets: Rofi(?)
-- Notifications: Rofi(?)
+- Widgets: Rofi
+- Notifications: Rofi
 - Shell: Zshell
 - Terminal: WezTerm + tmux
 - Editor: Neovim
 - File Manager: Dolphin
-- Status Bar: Polybar (?)
-- Keyboard layout: QWERTY, (currently learning DVORAK)
-- Browser: Floorp, Brave
-
-## Demo
-
-***
-Insert screenshots and video of setup in use. might wanna show on the diff OS
-***
+- Status Bar: Polybar
+- Keyboard layout: QWERTY
+- Browser: Brave
 
 # REQUIREMENTS 
 
@@ -86,29 +78,12 @@ For individual plugins, see the [list of plugins](https://github.com/EZRA-DVLPR/
 >
 > For a complete install of individual packages, take a look at [the lazy-lock file](https://github.com/EZRA-DVLPR/dotfiles/blob/main/.config/nvim/lazy-lock.json).
 
-
-
 ## Font:
 
 I use [Maple Mono](https://github.com/subframe7536/maple-font) as my font for everything.
 If you want to download the config and use as is, make sure to download the font and then apply it to your terminal.
 
-# Showcase
-
-***
-Insert screenshots and video of setup in use. might wanna show on the diff OS
-***
-
 # Contributing
 
 I use this for myself and modify it based on my needs.
 If you happen to find any bugs/inconsistencies/errors, please feel free to report an issue or make a PR.
-
-# Tip Jar
-
-Donations for those who want to give.
-I share my stuff for the love of it, free of cost.
-If you choose to support me, then I offer you my humblest gratitude and wish you a lovely day!
-
-`Donation links here!`
-
